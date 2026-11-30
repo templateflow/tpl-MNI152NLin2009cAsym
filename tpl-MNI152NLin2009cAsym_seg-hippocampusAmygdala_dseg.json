@@ -1,0 +1,38 @@
+{
+  "Name": "FreeSurfer hippocampal subfields and amygdala nuclei",
+  "Description": "Combined hippocampal/amygdala segmentation, FreeSurfer model v22. The same 28 label indices are used in both hemispheres; label-wise extraction pools left and right structures. Derived by segmenting the MNI152NLin2009cAsym 1 mm T1w template itself using PETPrep/FreeSurfer; not a population-derived atlas of these structures.",
+  "Manual": false,
+  "SpatialReference": "bids::tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_T1w.nii.gz",
+  "Resolution": {
+    "01": "1 mm isotropic, on the grid of tpl-MNI152NLin2009cAsym_res-01_T1w.nii.gz (193x229x193)"
+  },
+  "Sources": [
+    "bids::tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_T1w.nii.gz"
+  ],
+  "Provenance": "Exported from PETPrep 0.0.10 derivatives sub-MNI152NLin2009cAsym_desc-preproc_seg-hippocampusAmygdala_dseg.nii.gz and .tsv.",
+  "GeneratedBy": [
+    {
+      "Name": "PETPrep",
+      "Version": "0.0.10"
+    },
+    {
+      "Name": "FreeSurfer",
+      "Version": "7.4.1",
+      "BuildStamp": "freesurfer-linux-centos8_x86_64-7.4.1-20230613-7eb8460"
+    }
+  ],
+  "ReferenceImageSHA256": "1f27aabea9f7183dc0c69dafa71e1787b921ca778d655d9c1bf302b273d5627a",
+  "SourceImageSHA256": "b39c16c939f21e5cd90118c5107d07a99c24bc2646ce0f41662830ed15eb227a",
+  "SourceLabelsSHA256": "5af36bf56e426ba110e0279558ddba477c7f7166d2bdb615da4090f331f50296",
+  "Preparation": "Original PETPrep export used nearest-neighbor reslicing into the preprocessed template T1w grid. This preparation performed no resampling and changed no voxel labels or spatial affine; only qform/sform codes were set to 4 (MNI_152).",
+  "LabelTable": "Original FreeSurfer indices and names preserved. Background index 0 and FreeSurfer 7.4.1 LUT colors included.",
+  "NonBackgroundLabelCount": 28,
+  "HemisphereLabels": "Shared indices across both hemispheres; not hemisphere-specific.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2015.04.042",
+    "https://doi.org/10.1016/j.neuroimage.2017.04.046",
+    "https://github.com/nipreps/petprep",
+    "https://surfer.nmr.mgh.harvard.edu/",
+    "https://github.com/templateflow/tpl-MNI152NLin2009cAsym"
+  ]
+}
