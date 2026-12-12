@@ -24,7 +24,7 @@
   "ReferenceImageSHA256": "1f27aabea9f7183dc0c69dafa71e1787b921ca778d655d9c1bf302b273d5627a",
   "SourceImageSHA256": "df24cecb820e7abae08afd9ce2d354ce7af10ea55dc417ba3b55e37d999b2aa0",
   "SourceLabelsSHA256": "4f7734f7b6590eacb8b536e58312d74bbea33de76f0f444b94af51d30b77d689",
-  "Preparation": "Original PETPrep export used nearest-neighbor reslicing into the preprocessed template T1w grid. This preparation performed no resampling and changed no voxel labels or spatial affine; only qform/sform codes were set to 4 (MNI_152).",
+  "Preparation": "Original PETPrep export used nearest-neighbor reslicing into the preprocessed template T1w grid. This preparation performed no resampling and changed no voxel labels or spatial affine; only qform/sform codes were set to 4 (MNI_152). ReferenceImageSHA256 is the SHA-256 of tpl-MNI152NLin2009cAsym_res-01_T1w.nii.gz as these labels were computed from it (November 2026). That T1w was written again from the MNI's file on 2026-12-11, on the same 0 to 10000 scale with finer steps (within 0.66 of the earlier values), so its SHA-256 differs; the earlier file stays available as an earlier version of the same S3 object.",
   "LabelTable": "Original FreeSurfer indices and names preserved. Background index 0 and FreeSurfer 7.4.1 LUT colors included.",
   "NonBackgroundLabelCount": 44,
   "ReferencesAndLinks": [
