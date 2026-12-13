@@ -1,3 +1,36 @@
+2.0.0 2026-12-15
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 126 files renamed and 5 removed.
+    .renames.tsv lists the former names, which the TemplateFlow client serves, with a
+    warning, until its version 27.0.
+  - template_description.json: RRID with its prefix; res blocks follow the file names
+    and the image headers; BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License LicenseRef-HPND-MNI (was 'See LICENSE file'); LICENSE starts
+    with its SPDX-License-Identifier line; License of 1 JSON sidecar; docs/licenses/
+    has the text of MIT.
+  - Atlases: tpl-MNI152NLin2009cAsym_atlases.tsv describes the atlases (each row
+    generates its atlas-<label>_description.json); fields of the atlas as a whole left
+    1 JSON sidecar.
+  - References to renamed files follow the new names in 6 JSON files.
+  - template_description.json: ReferencesAndLinks corrected.
+  - New files: README.md, docs/atlases/DKT31.md, docs/atlases/DiFuMo.md,
+    docs/atlases/HOCPA.md, docs/atlases/HOCPAL.md, docs/atlases/HOSPA.md,
+    docs/atlases/MASSP20.md, docs/atlases/MIAL67ThalamicNuclei.md,
+    docs/atlases/Schaefer2018.md, tpl-MNI152NLin2009cAsym_atlas-DKT31_dseg.tsv,
+    tpl-MNI152NLin2009cAsym_atlas-DiFuMo_scale-1024_probseg.json,
+    tpl-MNI152NLin2009cAsym_atlas-DiFuMo_scale-128_probseg.json,
+    tpl-MNI152NLin2009cAsym_atlas-DiFuMo_scale-256_probseg.json,
+    tpl-MNI152NLin2009cAsym_atlas-DiFuMo_scale-512_probseg.json,
+    tpl-MNI152NLin2009cAsym_atlas-DiFuMo_scale-64_probseg.json,
+    tpl-MNI152NLin2009cAsym_atlas-HOCPAL_dseg.tsv,
+    tpl-MNI152NLin2009cAsym_atlas-HOCPA_dseg.tsv,
+    tpl-MNI152NLin2009cAsym_atlas-HOSPA_dseg.tsv,
+    tpl-MNI152NLin2009cAsym_atlas-MIAL67ThalamicNuclei_probseg.tsv,
+    tpl-MNI152NLin2009cAsym_desc-carpet_dseg.json,
+    tpl-MNI152NLin2009cAsym_res-2_boldref.json,
+    tpl-MNI152NLin2009cAsym_seg-aseg_dseg.tsv,
+    tpl-MNI152NLin2009cAsym_seg-aseg_probseg.json,
+    tpl-MNI152NLin2009cAsym_seg-aseg_probseg.tsv.
+
 ## Fri Dec 11 00:00:00 2026 - Averages and LICENSE from the MNI's files, label storage, MIAL67, Schaefer2018
 The T1w, T2w and PD averages (res-01, res-02) are written again from the MNI's files
 (mni_icbm152_{t1,t2,pd}_tal_nlin_asym_09c.nii of mni_icbm152_nlin_asym_09c_nifti.zip), on the

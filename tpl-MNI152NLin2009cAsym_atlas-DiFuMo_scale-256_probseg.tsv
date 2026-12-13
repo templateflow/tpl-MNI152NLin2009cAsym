@@ -1,4 +1,4 @@
-Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
+index	name	yeo_networks7	yeo_networks17	gm	wm	csf
 1	Middle frontal gyrus anterior LH	SalVentAttnA	SalVentAttnB	0.586695983486764	0.368756961303868	0.043084972984381
 2	Middle frontal gyrus anterior RH	ContA	SalVentAttnB	0.669211638091079	0.254778712999749	0.06971050882056
 3	Cerebrospinal fluid (between superior parietal lobule and skull)	DorsAttnB	DorsAttnB	0.362251970608158	0.062204248082339	0.148603287738793

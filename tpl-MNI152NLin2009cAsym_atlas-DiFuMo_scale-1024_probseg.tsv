@@ -1,4 +1,4 @@
-Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
+index	name	yeo_networks7	yeo_networks17	gm	wm	csf
 1	Retrocalcarine cortex RH	VisCent	VisCent	0.4481405353262207	0.5364755823378832	0.0153973010223141
 2	Superior longitudinal fasciculus II mid-posterior RH	No network found	No network found	0.0173264119360224	0.982661041962447	2.3660546855248283e-05
 3	Arcuate fasciculus mid-anterior RH	DorsAttnB	ContA	0.5029148769880778	0.4737174507005034	0.0233761400386116
@@ -60,7 +60,7 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 59	Corpus callosum isthmus inferior	No network found	ContC	0.0974702839377017	0.9017237613998556	0.0008230371929159
 60	Calcarine sulcus posterior LH	VisCent	VisCent	0.5588556573444411	0.4112513993147461	0.0297770120510876
 61	Parieto-occipital sulcus posterior LH	VisCent	ContC	0.6697364652299821	0.1491950831981637	0.1805971900836574
-62	Ventromedial prefrontal cortex posterior 	LimbicA	LimbicB	0.7577092101147391	0.1546804161918659	0.0876068769595112
+62	Ventromedial prefrontal cortex posterior	LimbicA	LimbicB	0.7577092101147391	0.1546804161918659	0.0876068769595112
 63	Superior frontal sulcus middle LH	DefaultB	ContB	0.6427965877383122	0.1975239594335185	0.1529037320777383
 64	Cerebellum V LH	No network found	No network found	0.5992856986337078	0.3677459465994373	0.0280161544867888
 65	Parahippocampal sulcus	VisCent	DefaultC	0.7282830169629151	0.1827355974584585	0.0889868164116454
@@ -194,7 +194,7 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 193	Cerebrospinal fluid (between superior frontal sulcus and skull LH)	DefaultB	DefaultB	0.5863219742115235	0.0482499229328259	0.1206723441089221
 194	Superior longitudinal fasciculus I posterior RH	No network found	DorsAttnA	0.0553925144539828	0.9441563829806896	0.0004598164163524
 195	Frontomarginal gyrus RH	ContA	ContB	0.5273654453459717	0.4248384349034837	0.0464928928192657
-196	Lateral ventricles 	No network found	No network found	0.195586315725374	0.1822321685502675	0.6221811034259364
+196	Lateral ventricles	No network found	No network found	0.195586315725374	0.1822321685502675	0.6221811034259364
 197	Cuneus anterior LH	VisCent	VisPeri	0.6931706890954417	0.1775153825785614	0.1293295198152695
 198	Superior longitudinal fasciculus III mid-posterior LH	DorsAttnB	DorsAttnB	0.1442719450257823	0.852610681098068	0.0031148323559791
 199	Dorsal visual stream posterior LH	DorsAttnB	ContA	0.3647160146656001	0.6150110679434803	0.0202815892825901
@@ -249,7 +249,7 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 248	Fluid between cerebellum and occipital cortex	VisCent	VisCent	0.4932772775004653	0.0140868596685318	0.4625484972144898
 249	Angular sulcus mid-anterior LH	DorsAttnB	TempPar	0.5928760520267213	0.3638794670082807	0.0432275649221354
 250	Lateral geniculate nucleus LH	No network found	No network found	0.6628371924134877	0.2480928108670204	0.0890562973585822
-251	Caudate posterior 	No network found	No network found	0.3412807485306207	0.0505727332264654	0.6081553653560772
+251	Caudate posterior	No network found	No network found	0.3412807485306207	0.0505727332264654	0.6081553653560772
 252	Cerebellum Crus I LH	No network found	No network found	0.7570804405498244	0.2145177752595554	0.0267434771691293
 253	Supramarginal gyrus middle LH	SalVentAttnA	SalVentAttnB	0.6278729623149566	0.2226970148482571	0.0858259646628644
 254	Middle frontal sulcus anterior RH	SalVentAttnA	SalVentAttnB	0.6727570472241691	0.2039492590436191	0.0963125790598369
@@ -317,7 +317,7 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 316	Lateral fissure posterior	SomMotA	SomMotB	0.7419601907750218	0.1724395351550391	0.0856135444406823
 317	Optic chiasm	No network found	No network found	0.6579093096810785	0.1380003993506685	0.2040830599550912
 318	Superior frontal gyrus medial middle	SalVentAttnA	SalVentAttnB	0.6439230659173476	0.1190549821679467	0.2232460673346347
-319	Cerebellum VIIb 	No network found	No network found	0.7649230114500649	0.1855224346247883	0.0495310528305093
+319	Cerebellum VIIb	No network found	No network found	0.7649230114500649	0.1855224346247883	0.0495310528305093
 320	Optic radiation posterior RH	No network found	No network found	0.0824126378186269	0.916983678633191	0.0006065453857561
 321	Fluid between cerebellum and peduncle inferior	No network found	No network found	0.5209846461432445	0.2011819205650217	0.2778266692206414
 322	Insula middle superior	SalVentAttnA	SalVentAttnA	0.7541342825269916	0.1820702350719421	0.0638107119114665
@@ -445,7 +445,7 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 444	Globus pallidus posterior	No network found	SomMotB	0.1886667436785804	0.8108326837188096	0.000503202496193
 445	Parieto-occipital sulcus inferior LH	VisCent	DefaultC	0.796268436776288	0.0669783992464264	0.1367588472882907
 446	Angular gyrus postero-superior RH	ContA	ContB	0.6590758976744127	0.0784351526569006	0.1215270683219835
-447	Collateral sulcus anterior 	LimbicA	LimbicA	0.7321532940122335	0.2129657731608835	0.0544766854884769
+447	Collateral sulcus anterior	LimbicA	LimbicA	0.7321532940122335	0.2129657731608835	0.0544766854884769
 448	Superior parietal sulcus middle LH	DorsAttnB	DorsAttnA	0.5131021815003406	0.3954309176468902	0.0911559411396016
 449	Calcarine sulcus anterior LH	VisCent	VisPeri	0.6565090156437624	0.2791625814346493	0.0643369711010382
 450	Cerebrospinal fluid (between occipital pole superior and skull)	DefaultB	DefaultA	0.3276336945392468	0.0141111687097704	0.0963462375768588
@@ -615,7 +615,7 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 614	Superior temporal gyrus anterior medial	SalVentAttnA	SalVentAttnA	0.5122606199341936	0.4494803894269598	0.0382659094990099
 615	Caudate anterior RH	No network found	No network found	0.5043540035081957	0.4937925121116639	0.0018583520882514
 616	Occipital pole	VisCent	VisCent	0.5092827629867619	0.4135200926830036	0.0653791937911566
-617	Superior occipital fasciculus II mid-anterior 	No network found	No network found	0.2284042162747695	0.7425990849839684	0.0290035194442938
+617	Superior occipital fasciculus II mid-anterior	No network found	No network found	0.2284042162747695	0.7425990849839684	0.0290035194442938
 618	Superior parietal sulcus superior LH	DorsAttnB	DorsAttnB	0.4681430132396598	0.4177622807153885	0.1078779187073879
 619	Cerebrospinal fluid (between precentral gyrus and skull LH)	DefaultB	ContB	0.4838164693080265	0.0406631611049	0.1582079111345493
 620	Postcentral gyrus mid-superior LH	SomMotA	SomMotA	0.4316918751947808	0.4834022062091672	0.083804484558054
@@ -648,9 +648,9 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 647	Cerebellum IV	No network found	No network found	0.7048702269827769	0.2528806391385485	0.0422498479401394
 648	Superior temporal gyrus anterior medial RH	LimbicA	LimbicA	0.6541762204853653	0.0988603780770919	0.2460657476980636
 649	Cerebellum Crus II LH	No network found	No network found	0.6657100953306803	0.3188361357965137	0.0154601346313845
-650	Paracentral lobule posterior 	SomMotA	SomMotA	0.5322845461963303	0.2052185827978457	0.2622709007689206
+650	Paracentral lobule posterior	SomMotA	SomMotA	0.5322845461963303	0.2052185827978457	0.2622709007689206
 651	Superior parietal lobule antero-superior LH	DorsAttnB	DorsAttnB	0.4994800013223508	0.3798724943890586	0.1166616269232843
-652	Superior frontal gyrus medial superior 	DefaultB	DefaultB	0.6419527744337857	0.0836349735873272	0.2206488077747503
+652	Superior frontal gyrus medial superior	DefaultB	DefaultB	0.6419527744337857	0.0836349735873272	0.2206488077747503
 653	Collateral sulcus middle LH	LimbicA	DefaultC	0.6923158298906307	0.275218786355233	0.0324599637108855
 654	Middle temporal gyrus mid-posterior RH	DefaultB	TempPar	0.6880691763571394	0.2577850095775679	0.0541568418668001
 655	Precentral sulcus medial LH	SomMotA	SomMotA	0.4854174001192555	0.4601345431975383	0.0533915682881615
@@ -729,7 +729,7 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 728	Pars triangularis anterior LH	ContA	ContA	0.6510844704628982	0.1755119023478225	0.1024599138482609
 729	Corpus callosum rostrum	No network found	No network found	0.3133566277367096	0.204753884233052	0.4818948259008349
 730	Middle frontal gyrus anterior RH	ContA	ContB	0.6368044325539197	0.2862795660618524	0.0673104409866137
-731	Cingulate mid-posterior 	SomMotA	SalVentAttnA	0.6997615026263595	0.1249578303079284	0.1752829997019525
+731	Cingulate mid-posterior	SomMotA	SalVentAttnA	0.6997615026263595	0.1249578303079284	0.1752829997019525
 732	Cerebellum V	No network found	No network found	0.8338943910546508	0.1456737820567049	0.0204264601735454
 733	Circular sulcus of the insula superior	SalVentAttnA	SalVentAttnA	0.2372986056153929	0.7597243150133005	0.0029834846730331
 734	Middle frontal gyrus mid-posterior LH	DefaultB	ContB	0.542810936202056	0.3686228281555705	0.074942098411644
@@ -847,7 +847,7 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 846	Cuneus superior	VisCent	VisPeri	0.6592465400733022	0.2084489060107292	0.1323123175299909
 847	Postcentral gyrus superior RH	SomMotA	SomMotA	0.4529675773640719	0.3576481247486895	0.1762180689468535
 848	Paracingulate sulcus superior RH	SalVentAttnA	SalVentAttnB	0.3778647891219721	0.6048267469782121	0.0172993187555098
-849	Parieto-occipital sulcus 	VisCent	VisPeri	0.7571606845677346	0.0893071911038557	0.1534991849115005
+849	Parieto-occipital sulcus	VisCent	VisPeri	0.7571606845677346	0.0893071911038557	0.1534991849115005
 850	Angular sulcus mid-posterior RH	DorsAttnB	DefaultC	0.6621338399701536	0.2797883459780683	0.0580830088910604
 851	Putamen anterior LH	No network found	No network found	0.5623239558645389	0.4372139962560713	0.0004649236003053
 852	Angular gyrus antero-inferior LH	DefaultB	TempPar	0.6674340221819945	0.1289291305587523	0.1230345163777344
@@ -939,7 +939,7 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 938	Superior temporal gyrus mid-posterior RH	SomMotA	TempPar	0.798506440604402	0.0730475759019793	0.1152529614912957
 939	Parieto-occipital sulcus anterior LH	DefaultB	DefaultC	0.7883828554049555	0.0890632993548814	0.122552892703655
 940	Supramarginal gyrus anterior RH	SalVentAttnA	DorsAttnB	0.5192194854360801	0.4396340968914849	0.0410578729325179
-941	Parieto-occipital sulcus postero-superior 	VisCent	ContC	0.5476273250123602	0.0797408806252139	0.2429321835757852
+941	Parieto-occipital sulcus postero-superior	VisCent	ContC	0.5476273250123602	0.0797408806252139	0.2429321835757852
 942	Cerebral peduncles superior	No network found	No network found	0.48618224001133	0.5115012842311664	0.0023227140871734
 943	Inferior frontal sulcus posterior superior LH	ContA	ContB	0.5750324814585178	0.3376069420783279	0.0789940251254356
 944	Frontal pole mid-superior RH	DefaultB	DefaultA	0.5875703481811728	0.2859032789286685	0.0691747805193318
@@ -973,7 +973,7 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 972	Middle temporal gyrus posterior superior LH	SalVentAttnA	TempPar	0.6728142106715026	0.1190867071870616	0.1285596458054731
 973	Suborbital sulcus	DefaultB	DefaultA	0.505763464795181	0.473477918562268	0.020770825224304
 974	Middle frontal gyrus posterior superior RH	ContA	ContA	0.5255294952643987	0.4186278816855538	0.0496250868280848
-975	Globus pallidus anterior 	No network found	No network found	0.348741032623335	0.6512246635158823	5.220542684497499e-05
+975	Globus pallidus anterior	No network found	No network found	0.348741032623335	0.6512246635158823	5.220542684497499e-05
 976	Lateral orbital gyrus LH	DefaultB	DefaultB	0.7433339709775018	0.1700542946011971	0.0566687765163167
 977	Supramarginal gyrus posterior inferior RH	DefaultB	DefaultA	0.7391750602740981	0.1586224304113396	0.0753408824305475
 978	Middle temporal gyrus mid-posterior LH	DefaultB	TempPar	0.7443436118670854	0.154884511813852	0.0791453972394519
@@ -998,7 +998,7 @@ Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
 997	Subcentral gyrus posterior RH	SomMotA	SomMotB	0.5952497737626004	0.2914328549423225	0.0869041305193616
 998	Superior parietal lobule posterior LH	DorsAttnB	DorsAttnA	0.4663774822704628	0.410078169621122	0.1123558693215853
 999	Cerebellum Crus II RH	No network found	No network found	0.8353750942938339	0.0994988754621019	0.0632463457390971
-1000	Cingulate gyrus mid-anterior 	SalVentAttnA	SalVentAttnA	0.7616565306355066	0.0227311124328938	0.215616759886989
+1000	Cingulate gyrus mid-anterior	SalVentAttnA	SalVentAttnA	0.7616565306355066	0.0227311124328938	0.215616759886989
 1001	Cerebellum VI RH	No network found	No network found	0.8416156069323277	0.1406874587833786	0.0177028525905353
 1002	Middle frontal gyrus posterior superior LH	ContA	ContB	0.5893560022699418	0.243994227386915	0.1362801735696527
 1003	Cerebellum VI	No network found	No network found	0.8466005691251185	0.0253499650469593	0.1223374220970122

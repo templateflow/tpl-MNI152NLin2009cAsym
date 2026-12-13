@@ -1,4 +1,4 @@
-Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
+index	name	yeo_networks7	yeo_networks17	gm	wm	csf
 1	Middle frontal gyrus lateral LH	ContA	ContB	0.6249334882970624	0.2629568129345495	0.0915192240351307
 2	Middle frontal gyrus anterior	SalVentAttnA	SalVentAttnB	0.6172681361634568	0.3356951706986724	0.046547644650917
 3	Superior occipital gyrus	VisCent	VisCent	0.5740859611922293	0.3395396289648551	0.0847408569248023

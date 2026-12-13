@@ -1,4 +1,4 @@
-Component	Difumo_names	Yeo_networks7	Yeo_networks17	GM	WM	CSF
+index	name	yeo_networks7	yeo_networks17	gm	wm	csf
 1	Superior frontal sulcus	DefaultB	DefaultA	0.6899956156495173	0.1857091944832086	0.1168844549891865
 2	Fusiform gyrus	No network found	No network found	0.8447325231765037	0.0210264314186208	0.1337885920145591
 3	Calcarine cortex posterior	VisCent	VisPeri	0.601767818274053	0.3020671197728652	0.0912973216275698
