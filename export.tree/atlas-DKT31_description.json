@@ -1,0 +1,16 @@
+{
+  "Name": "Mindboggle DKT31 labels",
+  "License": "CC-BY-4.0",
+  "Description": "Cortical labels of the Desikan-Killiany-Tourville protocol (31 regions per hemisphere) and the non-cortical labels of Mindboggle (Klein and Tourville, 2012).",
+  "Authors": [
+    "Klein A",
+    "Tourville J"
+  ],
+  "Curators": [
+    "Esteban O"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3389/fnins.2012.00171",
+    "https://osf.io/kgdey/"
+  ]
+}

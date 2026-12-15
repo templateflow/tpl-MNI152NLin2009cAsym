@@ -1,0 +1,25 @@
+{
+  "Name": "Harvard-Oxford cortical structural atlas",
+  "License": "CC-BY-SA-4.0",
+  "Description": "Probabilistic atlas of 48 cortical structural areas, derived from structural data and segmentations of the Harvard Center for Morphometric Analysis, as distributed by FSL.",
+  "Authors": [
+    "Makris N",
+    "Goldstein JM",
+    "Kennedy D",
+    "Hodge SM",
+    "Caviness VS",
+    "Faraone SV",
+    "Tsuang MT",
+    "Seidman LJ"
+  ],
+  "Curators": [
+    "Esteban O"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.schres.2005.11.020",
+    "https://doi.org/10.1176/appi.ajp.162.7.1256",
+    "https://doi.org/10.1016/j.neuroimage.2006.01.021",
+    "https://doi.org/10.1016/j.biopsych.2006.06.027",
+    "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/other/datasets"
+  ]
+}

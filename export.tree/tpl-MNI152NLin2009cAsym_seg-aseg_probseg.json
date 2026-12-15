@@ -1,0 +1,5 @@
+{
+  "freesurfer_label": {
+    "Description": "The FreeSurfer label of the volume: its value in the seg-aseg dseg images and in FreeSurferColorLUT.txt."
+  }
+}
