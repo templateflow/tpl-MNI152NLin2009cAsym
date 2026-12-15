@@ -1,3 +1,0 @@
-{
-  "Description": "BOLD reference template of fMRIPrep (formerly desc-fMRIPrep). NiWorkflows registers it to the BOLD reference of a run (an affine registration) to bring the brain mask of MNI152NLin2009cAsym into that run, as a first, tentative mask."
-}

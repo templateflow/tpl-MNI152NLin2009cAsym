@@ -1,6 +1,0 @@
-{
-  "xyz": {
-    "Description": "Centre of mass of the label in the res-2 image, rounded to voxel indices (i, j, k) of the res-2 grid."
-  },
-  "License": "CC-BY-SA-4.0"
-}
