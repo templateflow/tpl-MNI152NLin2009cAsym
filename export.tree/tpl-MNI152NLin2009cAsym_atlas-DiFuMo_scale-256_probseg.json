@@ -1,0 +1,17 @@
+{
+  "yeo_networks7": {
+    "Description": "The network of Yeo et al. (2011, 7 networks) that overlaps the component most ('No network found' when none does)."
+  },
+  "yeo_networks17": {
+    "Description": "The network of Yeo et al. (2011, 17 networks) that overlaps the component most ('No network found' when none does)."
+  },
+  "gm": {
+    "Description": "Overlap of the component with the gray-matter probability map of ICBM152 2009 (dot product); DiFuMo suggests components above 0.3 for fMRI analyses."
+  },
+  "wm": {
+    "Description": "Overlap of the component with the white-matter probability map of ICBM152 2009 (dot product)."
+  },
+  "csf": {
+    "Description": "Overlap of the component with the CSF probability map of ICBM152 2009 (dot product)."
+  }
+}
