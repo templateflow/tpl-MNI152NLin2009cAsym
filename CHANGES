@@ -1,3 +1,11 @@
+2.0.1 2026-12-15
+  - The former names of the Schaefer2018 17-network parcellations of 500, 600, 800 and
+    1000 parcels (the res-01 and res-02 images and their tables) serve again the files
+    they had before 2.0.0, with their former parcel numbers, and .renames.tsv lists them
+    as removed (n/a) instead of renamed. Released clients keep the former tables in their
+    home folders and download the images by name: with 2.0.0, they got the renumbered
+    images. The new names keep CBIG's current numbering.
+
 2.0.0 2026-12-15
   - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 126 files renamed and 5 removed.
     .renames.tsv lists the former names, which the TemplateFlow client serves, with a
